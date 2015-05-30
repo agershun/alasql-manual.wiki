@@ -76,3 +76,7 @@ VIII. Appendixes
 [Bibliography](biblio)
 
 [Index](bookindex)
+
+### Credits
+
+This AlaSQL documentation was adapted on the base of the [PostgreSQL documentation](http://www.postgresql.org/docs/9.4/static/index.html). Many thanks to authors of PostgreSQL and PostgreSQL documentation for their great open-source project.
