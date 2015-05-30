@@ -7,74 +7,72 @@
 [Preface](preface)
 
 * [What is AlaSQL?](intro-whatis)
-* Brief History of AlaSQL
-* Conventions
-* Further Information
-* Bug Reporting Guidelines
+* [Brief History of AlaSQL](history)
+* [Conventions](notation)
+* [Further Information](resources)
+* [Bug Reporting Guidelines](bug-reporting)
 
-I. Tutorial
+I. [Tutorial](tutorial)
 
-* Getting Started
-* The SQL Language
-* Advanced Features
+* [Getting Started](tutorial-start)
+* [The SQL Language](tutorial-sql)
+* [Advanced Features](tutorial-advanced)
 
-II. The SQL Language
+II. [The SQL Language](sql)
 
-* SQL Syntax
-* Data Definition
-* Data Manipulation
-* Queries
-* Data Types
-* Functions and Operators
-* Type Conversion
-* Indexes
-* Performance Tips
+* [SQL Syntax](sql-syntax)
+* [Data Definition](ddl)
+* [Data Manipulation](dml)
+* [Queries](queries)
+* [Data Types](datatype)
+* [Functions and Operators](functions)
+* [Type Conversion](typeconv)
+* [Indexes](indexes)
+* [Performance Tips](performance-tips)
 
 III. Administration
 
-* Installation
-* Installation from Source Code
-* Managing Databases
-* Localization
-* Routine Database Maintenance Tasks
-* Backup and Restore
+* [Installation](installation)
+* [Managing Databases](managing-databases)
+* [Localization](charset)
+* [Routine Database Maintenance Tasks](maintenance)
+* [Backup and Restore](backup)
 
 IV. Client Interfaces
-* JavaScript
-* TypeScript
-* The Information Schema
+* [JavaScript](javascript)
+* [TypeScript](typescript)
+* [Clojure](clojure)
+* [The Information Schema](information-schema)
 
 V. AlaSQL Programming
-* Extending SQL
-* Triggers
-* SQL Procedural Language
-* WebWorker Processes
+* [Extending SQL](extend)
+* [Triggers](triggers)
+* [SQL Procedural Language](plsql)
+* [WebWorker Processes](webworker)
 
 VI. Reference
-* SQL Commands
-* AlaSQL Client Applications
-* AlaSQL Server Applications
+* [SQL Commands](sql-commands)
+* [AlaSQL Client Applications](reference-client)
+* [AlaSQL Server Applications](reference-server)
 
 VII. Internals
-* Overview of AlaSQL Internals
-* System Catalogs
-* Frontend/Backend Protocol
-* AlaSQL Coding Conventions
-* Database Physical Storage
-61. How the Planner works
+* [Overview of AlaSQL Internals](overview)
+* [AlaSQL Coding Conventions](source)
+* [Database Physical Storage](storage)
 
 VIII. Appendixes
-* AlaSQL Error Codes
-* Date/Time Support
-* SQL Key Words
-* SQL Conformance
-* Release Notes
-* Additional Supplied Modules
-* Additional Supplied Programs
-* External Projects
-* The Source Code Repository
-* Documentation
-* Acronyms
+* [AlaSQL Error Codes](errcodes-appendix)
+* [Date/Time Support](datetime-appendix)
+* [SQL Key Words](sql-keywords-appendix)
+* [SQL Conformance](features)
+* [Release Notes](release)
+* [Additional Supplied Modules](contrib)
+* [Additional Supplied Programs](contrib-prog)
+* [External Projects](external-projects)
+* [The Source Code Repository](sourcerepo)
+* [Documentation](docguide)
+* [Acronyms](acronyms)
 
-Bibliography
-Index
+[Bibliography](biblio)
+
+[Index](bookindex)
